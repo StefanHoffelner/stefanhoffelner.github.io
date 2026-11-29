@@ -67,22 +67,23 @@ permalink: /publications/
 6. **On a local variant of the 12th Delfino Problem — the \(\Sigma\)-side**, with Sandra Müller. Submitted.  
    [arXiv](https://doi.org/10.48550/arXiv.2606.13199) · [PDF](/papers/local-delfino-sigma-side.pdf)
 
-7. **On a local variant of the 12th Delfino problem — the \(\Pi\)-side**. Submitted.  
-   [arXiv](https://doi.org/10.48550/arXiv.2606.13210) · [PDF](/papers/local-delfino-pi-side.pdf)
-
-8. **Forcing \(\mathbf{\Sigma}^1_1\)-Separation on \(\omega_1^{\omega_1}\)**. Submitted.  
+7. **Forcing \(\mathbf{\Sigma}^1_1\)-Separation on \(\omega_1^{\omega_1}\)**. Submitted.  
    [arXiv](https://doi.org/10.48550/arXiv.2605.21175) · [PDF](/papers/generalized-separation.pdf)
 
-9. **On graphs of total projective functions**. Submitted.  
+8. **On graphs of total projective functions**. Submitted.  
    [arXiv](https://doi.org/10.48550/arXiv.2605.21184) · [PDF](/papers/on-graphs-of-total-projective-functions.pdf)
 
-10. **Projective maximal families of orthogonal measures and global \(\Sigma\)-uniformization**. Submitted.  
-    [PDF](/papers/projective-maximal-families-orthogonal-measures-global-sigma-uniformization.pdf)
+9. **Projective maximal families of orthogonal measures and global \(\Sigma\)-uniformization**. Submitted.  
+   [PDF](/papers/projective-maximal-families-orthogonal-measures-global-sigma-uniformization.pdf)
 
-11. **Separating \(\Pi^1_{n+2}\) and \(\Sigma^1_{n+2}\) Maximal Almost Disjoint Families**. Submitted.  
+10. **Separating \(\Pi^1_{n+2}\) and \(\Sigma^1_{n+2}\) Maximal Almost Disjoint Families**. Submitted.  
     [PDF](/papers/separating-pi1nplus2-sigma1nplus2-mad-families.pdf)
 
 ## Preprints
+
+- **On a local variant of the 12th Delfino problem — the \(\Pi\)-side**.  
+  Preprint.  
+  [arXiv](https://doi.org/10.48550/arXiv.2606.13210) · [PDF](/papers/local-delfino-pi-side.pdf)
 
 - **Global Σ-separation and fixed-level Π-uniformization in forcing extensions of _L_**.  
   Preprint.  
