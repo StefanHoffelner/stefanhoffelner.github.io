@@ -79,18 +79,17 @@ permalink: /publications/
 10. **Separating \(\Pi^1_{n+2}\) and \(\Sigma^1_{n+2}\) Maximal Almost Disjoint Families**. Submitted.  
     [PDF](/papers/separating-pi1nplus2-sigma1nplus2-mad-families.pdf)
 
+11. **Global Σ-separation and fixed-level Π-uniformization in forcing extensions of _L_**. Submitted.  
+    [PDF](/papers/global-sigma-separation-fixed-level-pi-uniformization.pdf)
+
 ## Preprints
 
 - **On a local variant of the 12th Delfino problem — the \(\Pi\)-side**.  
   Preprint.  
   [arXiv](https://doi.org/10.48550/arXiv.2606.13210) · [PDF](/papers/local-delfino-pi-side.pdf)
 
-- **Global Σ-separation and fixed-level Π-uniformization in forcing extensions of _L_**.  
-  Preprint.  
-  [PDF](/papers/global-sigma-separation-fixed-level-pi-uniformization.pdf)
-
 - **Forcing \(\boldsymbol{\Sigma}^1_3\)-Separation and a \(\Delta^1_3\) Wellorder**.  
-  Preprint.  
+  Draft.  
   [PDF](/papers/forcing-sigma13-separation-delta13-wellorder.pdf)
 
 - **Forcing global \(\Pi^2_n\) uniformization, with and without projective determinacy**.  
