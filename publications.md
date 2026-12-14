@@ -82,6 +82,9 @@ permalink: /publications/
 11. **Global Σ-separation and fixed-level Π-uniformization in forcing extensions of _L_**. Submitted.  
     [PDF](/papers/global-sigma-separation-fixed-level-pi-uniformization.pdf)
 
+12. **Forcing global \(\Pi^2_n\) uniformization, with and without projective determinacy**. Submitted.  
+    [PDF](/papers/forcing-global-pi2n-uniformization.pdf)
+
 ## Preprints
 
 - **On a local variant of the 12th Delfino problem — the \(\Pi\)-side**.  
@@ -91,10 +94,6 @@ permalink: /publications/
 - **Forcing \(\boldsymbol{\Sigma}^1_3\)-Separation and a \(\Delta^1_3\) Wellorder**.  
   Draft.  
   [PDF](/papers/forcing-sigma13-separation-delta13-wellorder.pdf)
-
-- **Forcing global \(\Pi^2_n\) uniformization, with and without projective determinacy**.  
-  Preprint.  
-  [PDF](/papers/forcing-global-pi2n-uniformization.pdf)
 
 - **\(\boldsymbol{\Delta}^1_3\) regularity and failure of definable uniformization**.  
   Preprint.  
