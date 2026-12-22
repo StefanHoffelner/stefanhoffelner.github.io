@@ -5,6 +5,8 @@ permalink: /publications/
 
 # Publications
 
+**The preprints on this page are often more up to date than their arXiv versions.**
+
 ## Publications
 
 1. <strong>A <math><msubsup><mi mathvariant="normal">Σ</mi><mn>4</mn><mn>1</mn></msubsup></math> wellorder of the reals with NS saturated</strong>, with S. D. Friedman.  
