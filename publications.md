@@ -114,6 +114,7 @@ permalink: /publications/
 ## Notes
 
 - <strong><math><msubsup><mi mathvariant="normal">𝚷</mi><mi>n</mi><mn>1</mn></msubsup></math>-Reduction implies <math><msubsup><mi mathvariant="normal">𝚺</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>1</mn></msubsup></math>-Reduction</strong>. 22 December 2026.  
+  This note was inspired by <a href="https://arxiv.org/abs/2612.27656">K. Ichikawa’s recent result on <math><msub><mi>β</mi><mi>n</mi></msub></math>-model reflection</a>.  
   [PDF](/papers/pi1n-reduction-implies-sigma1nplus1-reduction.pdf)
 
 - **Projective reduction and wellorders of the reals**. 23 November 2026.  
