@@ -111,6 +111,11 @@ permalink: /publications/
   Preprint.  
   [PDF](/papers/coanalytic-mad-families-global-sigma-uniformization.pdf)
 
+## Notes
+
+- **\(\mathbf{\Pi}^1_n\)-Reduction implies \(\mathbf{\Sigma}^1_{n+1}\)-Reduction**. 22 December 2026.  
+  [PDF](/papers/pi1n-reduction-implies-sigma1nplus1-reduction.pdf)
+
 ## PhD thesis
 
 - **Projective Wellorders and the Nonstationary Ideal**. PhD thesis, Kurt Gödel Research Center, University of Vienna, 2016.
