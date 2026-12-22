@@ -116,6 +116,10 @@ permalink: /publications/
 - <strong><math><msubsup><mi mathvariant="normal">𝚷</mi><mi>n</mi><mn>1</mn></msubsup></math>-Reduction implies <math><msubsup><mi mathvariant="normal">𝚺</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>1</mn></msubsup></math>-Reduction</strong>. 22 December 2026.  
   [PDF](/papers/pi1n-reduction-implies-sigma1nplus1-reduction.pdf)
 
+- **Projective reduction and wellorders of the reals**. 23 November 2026.  
+  This short standalone proof grew out of my work on <a href="/papers/forcing-sigma13-separation-delta13-wellorder.pdf">a <math><msubsup><mi mathvariant="normal">Δ</mi><mn>3</mn><mn>1</mn></msubsup></math> wellorder and <math><msubsup><mi mathvariant="normal">𝚺</mi><mn>3</mn><mn>1</mn></msubsup></math>-separation</a> and on <a href="/papers/local-delfino-pi-side.pdf">the <math><mi mathvariant="normal">Π</mi></math>-side of a local variant of the 12th Delfino problem</a>.  
+  [PDF](/papers/projective-reduction-and-wellorders.pdf)
+
 ## PhD thesis
 
 - **Projective Wellorders and the Nonstationary Ideal**. PhD thesis, Kurt Gödel Research Center, University of Vienna, 2016.
