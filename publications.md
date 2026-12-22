@@ -113,7 +113,7 @@ permalink: /publications/
 
 ## Notes
 
-- **\(\mathbf{\Pi}^1_n\)-Reduction implies \(\mathbf{\Sigma}^1_{n+1}\)-Reduction**. 22 December 2026.  
+- <strong><math><msubsup><mi mathvariant="normal">𝚷</mi><mi>n</mi><mn>1</mn></msubsup></math>-Reduction implies <math><msubsup><mi mathvariant="normal">𝚺</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>1</mn></msubsup></math>-Reduction</strong>. 22 December 2026.  
   [PDF](/papers/pi1n-reduction-implies-sigma1nplus1-reduction.pdf)
 
 ## PhD thesis
