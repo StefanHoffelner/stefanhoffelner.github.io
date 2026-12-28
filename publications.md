@@ -89,6 +89,14 @@ permalink: /publications/
 
 ## Preprints
 
+- **Uniformization and regularity at the third projective level**.  
+  *Preliminary draft.* Posted 28 December 2026.  
+  [PDF](/papers/local-delfino-i.pdf)
+
+- **The local twelfth Delfino problem at higher projective levels**.  
+  *Preliminary draft.* Posted 28 December 2026.  
+  [PDF](/papers/local-delfino-ii.pdf)
+
 - <strong>Forcing <math><msup><mi mathvariant="normal">Borel</mi><mo>∗</mo></msup><mo>=</mo><msubsup><mi mathvariant="normal">𝚫</mi><mn>1</mn><mn>1</mn></msubsup></math> on <math><msubsup><mi>ω</mi><mn>1</mn><msub><mi>ω</mi><mn>1</mn></msub></msubsup></math></strong>, with Miguel Moreno.  
   Preprint.  
   [PDF](/papers/forcing-borel-star-equals-delta11.pdf)
